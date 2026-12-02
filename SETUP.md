@@ -17,8 +17,6 @@ git commit -m "Build animated GitHub profile"
 gh repo create kshashank889-source/kshashank889-source --public --source=. --remote=origin --push
 ```
 
-On the first browser-based publish, the workflow restores the prepared source bundle and pinned fonts if the renderer is missing, then commits those initial files. Subsequent updates commit only generated cards.
-
 The workflow runs when `profile/**` changes, on manual dispatch, and daily at 00:17 UTC (05:47 IST). It installs Python 3.12, fontTools and Pillow, renders the cards with the automatically supplied `GITHUB_TOKEN`, and commits only changed files under `profile/cards/`.
 
 ## Edit your information
