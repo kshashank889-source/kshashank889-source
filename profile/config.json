@@ -99,11 +99,10 @@
         "Python",
         "Hugging Face",
         "OpenAI"
-      ],
-      "award": "Final Year Major Project - Department Winner #1"
+      ]
     },
     {
-      "name": "Monocular Depth Estimation",
+      "name": "Real-Time Monocular Depth Estimation",
       "repo": null,
       "url": null,
       "visibility": "Resume project",
@@ -115,7 +114,8 @@
         "OpenCV",
         "NumPy",
         "Flask"
-      ]
+      ],
+      "award": "Final Year Major Project - Department Winner #1"
     },
     {
       "name": "ConnectVerse",
