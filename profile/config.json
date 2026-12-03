@@ -1,7 +1,12 @@
 {
   "username": "kshashank889-source",
   "name": "Shashank Kumar",
-  "roles": ["Software Development Engineer", "AI Engineer", "Agentic AI Engineer", "Full Stack Engineer"],
+  "roles": [
+    "Software Development Engineer",
+    "AI Engineer",
+    "Agentic AI Engineer",
+    "Full Stack Engineer"
+  ],
   "location": "Bengaluru, India",
   "college": "JSS Academy of Technical Education, Bengaluru",
   "degree": "B.E. Computer Science (AI & ML)",
@@ -10,27 +15,146 @@
   "email": "kshashank889@gmail.com",
   "linkedin": "https://www.linkedin.com/in/shashank-kumar-650a76278/",
   "about": [
-    ["What do you build?", "Full-stack apps and useful AI experiences."],
-    ["What is your focus?", "AI engineering, agentic AI and web development."],
-    ["What are you studying?", "B.E. Computer Science (AI & ML), 2023 - 2027."],
-    ["What brings you here?", "Turning ideas into software. Let's build!"]
+    [
+      "What do you build?",
+      "Full-stack apps and useful AI experiences."
+    ],
+    [
+      "What is your focus?",
+      "AI engineering, agentic AI and web development."
+    ],
+    [
+      "What are you studying?",
+      "B.E. Computer Science (AI & ML), 2023 - 2027."
+    ],
+    [
+      "What brings you here?",
+      "Turning ideas into software. Let's build!"
+    ]
   ],
   "stack_rings": [
-    {"title": "01 / INTERFACES & LANGUAGES", "tools": ["OpenJDK", "JavaScript", "TypeScript", "Python", "React", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "Vite", "npm"]},
-    {"title": "02 / BACKEND & CLOUD", "tools": ["Node.js", "Express", "FastAPI", "Flask", "MongoDB", "MySQL", "Firebase", "Supabase", "Git", "GitHub", "Vercel", "Postman"]},
-    {"title": "03 / AI & DATA", "tools": ["TensorFlow", "Keras", "Hugging Face", "PyTorch", "OpenCV", "NumPy", "Google Gemini", "OpenAI", "Cloudinary", "JSON Web Tokens", "Mongoose", "ElevenLabs"]}
+    {
+      "title": "01 / INTERFACES & LANGUAGES",
+      "tools": [
+        "OpenJDK",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "React",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Vite",
+        "npm"
+      ]
+    },
+    {
+      "title": "02 / BACKEND & CLOUD",
+      "tools": [
+        "Node.js",
+        "Express",
+        "FastAPI",
+        "Flask",
+        "MongoDB",
+        "MySQL",
+        "Firebase",
+        "Supabase",
+        "Git",
+        "GitHub",
+        "Vercel",
+        "Postman"
+      ]
+    },
+    {
+      "title": "03 / AI & DATA",
+      "tools": [
+        "TensorFlow",
+        "Keras",
+        "Hugging Face",
+        "PyTorch",
+        "OpenCV",
+        "NumPy",
+        "Google Gemini",
+        "OpenAI",
+        "Cloudinary",
+        "JSON Web Tokens",
+        "Mongoose",
+        "ElevenLabs"
+      ]
+    }
   ],
   "projects": [
-    {"name": "NewsScope AI", "repo": "NewsScope-AI-repo", "url": "https://github.com/kshashank889-source/NewsScope-AI-repo", "visibility": "Public", "description": "News intelligence with credibility analysis, summarization and accessible voice features.", "language": "Python / JavaScript", "tech": ["React", "Flask", "Python", "Hugging Face", "OpenAI"]},
-    {"name": "Monocular Depth Estimation", "repo": null, "url": null, "visibility": "Resume project", "description": "Single-camera depth maps with MiDaS/DPT for autonomous-driving scene understanding.", "language": "Python", "tech": ["Python", "PyTorch", "OpenCV", "NumPy", "Flask"]},
-    {"name": "ConnectVerse", "repo": null, "url": null, "visibility": "Resume project", "description": "A full-stack social platform with authentication, posts, image sharing and personal feeds.", "language": "JavaScript", "tech": ["Next.js", "React", "Node.js", "Express", "MongoDB"]},
-    {"name": "More from Shashank", "repo": null, "url": "https://github.com/kshashank889-source?tab=repositories", "visibility": "Explore", "description": "Browse my repositories and follow the next build. A fourth project will be added here.", "language": "Always building", "tech": ["GitHub", "Git", "Python", "React"], "is_project": false}
+    {
+      "name": "NewsScope AI",
+      "repo": "NewsScope-AI-repo",
+      "url": "https://github.com/kshashank889-source/NewsScope-AI-repo",
+      "visibility": "Public",
+      "description": "News intelligence with credibility analysis, summarization and accessible voice features.",
+      "language": "Python / JavaScript",
+      "tech": [
+        "React",
+        "Flask",
+        "Python",
+        "Hugging Face",
+        "OpenAI"
+      ],
+      "award": "Final Year Major Project - Department Winner #1"
+    },
+    {
+      "name": "Monocular Depth Estimation",
+      "repo": null,
+      "url": null,
+      "visibility": "Resume project",
+      "description": "Single-camera depth maps with MiDaS/DPT for autonomous-driving scene understanding.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "NumPy",
+        "Flask"
+      ]
+    },
+    {
+      "name": "ConnectVerse",
+      "repo": null,
+      "url": null,
+      "visibility": "Resume project",
+      "description": "A full-stack social platform with authentication, posts, image sharing and personal feeds.",
+      "language": "JavaScript",
+      "tech": [
+        "Next.js",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "More from Shashank",
+      "repo": null,
+      "url": "https://github.com/kshashank889-source?tab=repositories",
+      "visibility": "Explore",
+      "description": "Browse my repositories and follow the next build. A fourth project will be added here.",
+      "language": "Always building",
+      "tech": [
+        "GitHub",
+        "Git",
+        "Python",
+        "React"
+      ],
+      "is_project": false
+    }
   ],
   "coding": [
-    {"name": "LeetCode", "url": null, "count": null, "goal": 500},
-    {"name": "CodeChef", "url": null, "count": null, "goal": 500},
-    {"name": "GeeksforGeeks", "url": null, "count": null, "goal": 500},
-    {"name": "HackerRank", "url": null, "count": null, "goal": 500}
+    {
+      "name": "LeetCode",
+      "url": null,
+      "count": null,
+      "goal": 500
+    }
   ],
   "notes": "Education, skills and three projects are sourced from Shashank's supplied resume. npm is a supporting tool for the listed JavaScript stack. Coding profiles, scores and two project URLs are intentionally unset. Do not infer scores or achievements."
 }
