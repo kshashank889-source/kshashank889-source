@@ -27,7 +27,11 @@
 - **Tools:** Git, GitHub, Vercel, Postman, Cloudinary, Firebase Authentication.
 - **Core concepts:** Data structures and algorithms, object-oriented programming.
 
-**Projects:** NewsScope AI (news intelligence and accessible voice tools); Real-Time Monocular Depth Estimation (**Final Year Major Project — Department Winner #1**; MiDaS/DPT, PyTorch and OpenCV); ConnectVerse (a full-stack social platform). Repository links will be added as available.
+**Projects:**
+
+1. **NewsScope AI:** News intelligence and accessible voice tools.
+2. **Real-Time Monocular Depth Estimation:** **Final Year Major Project — Department Winner #1**; MiDaS/DPT, PyTorch and OpenCV.
+3. **ConnectVerse:** A full-stack social platform.
 
 </details>
 
