@@ -27,7 +27,7 @@
 - **Tools:** Git, GitHub, Vercel, Postman, Cloudinary, Firebase Authentication.
 - **Core concepts:** Data structures and algorithms, object-oriented programming.
 
-**Projects:** NewsScope AI (**Final Year Major Project — Department Winner #1**; news intelligence and accessible voice tools); Monocular Depth Estimation (MiDaS/DPT, PyTorch and OpenCV); ConnectVerse (a full-stack social platform). Repository links will be added as available.
+**Projects:** NewsScope AI (news intelligence and accessible voice tools); Real-Time Monocular Depth Estimation (**Final Year Major Project — Department Winner #1**; MiDaS/DPT, PyTorch and OpenCV); ConnectVerse (a full-stack social platform). Repository links will be added as available.
 
 </details>
 
@@ -62,7 +62,7 @@
 
 <p align="center">
   <a href="https://github.com/kshashank889-source/NewsScope-AI-repo"><img src="profile/cards/12-project-1.svg" width="49%" alt="NewsScope AI: News intelligence with credibility analysis, summarization and accessible voice features." /></a>
-  <img src="profile/cards/12-project-2.svg" width="49%" alt="Monocular Depth Estimation: Single-camera depth maps with MiDaS/DPT for autonomous-driving scene understanding." />
+  <img src="profile/cards/12-project-2.svg" width="49%" alt="Real-Time Monocular Depth Estimation: Single-camera depth maps with MiDaS/DPT for autonomous-driving scene understanding." />
 </p>
 
 <p align="center">
