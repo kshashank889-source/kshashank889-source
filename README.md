@@ -27,7 +27,7 @@
 - **Tools:** Git, GitHub, Vercel, Postman, Cloudinary, Firebase Authentication.
 - **Core concepts:** Data structures and algorithms, object-oriented programming.
 
-**Projects:** NewsScope AI (news intelligence and accessible voice tools); Monocular Depth Estimation (MiDaS/DPT, PyTorch and OpenCV); ConnectVerse (a full-stack social platform). Repository links will be added as available.
+**Projects:** NewsScope AI (**Final Year Major Project — Department Winner #1**; news intelligence and accessible voice tools); Monocular Depth Estimation (MiDaS/DPT, PyTorch and OpenCV); ConnectVerse (a full-stack social platform). Repository links will be added as available.
 
 </details>
 
@@ -58,12 +58,6 @@
 
 <p align="center">
   <img src="profile/cards/11-coding-1.svg" width="49%" alt="LeetCode - profile not linked" />
-  <img src="profile/cards/11-coding-2.svg" width="49%" alt="CodeChef - profile not linked" />
-</p>
-
-<p align="center">
-  <img src="profile/cards/11-coding-3.svg" width="49%" alt="GeeksforGeeks - profile not linked" />
-  <img src="profile/cards/11-coding-4.svg" width="49%" alt="HackerRank - profile not linked" />
 </p>
 
 <p align="center">
@@ -77,13 +71,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kshashank889-source"><img src="profile/cards/13-link-1.svg" width="13.4%" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/shashank-kumar-650a76278/"><img src="profile/cards/13-link-2.svg" width="13.4%" alt="LinkedIn" /></a>
-  <a href="mailto:kshashank889@gmail.com"><img src="profile/cards/13-link-3.svg" width="13.4%" alt="Email" /></a>
-  <img src="profile/cards/13-link-4.svg" width="13.4%" alt="LeetCode - not linked yet" />
-  <img src="profile/cards/13-link-5.svg" width="13.4%" alt="CodeChef - not linked yet" />
-  <img src="profile/cards/13-link-6.svg" width="13.4%" alt="GeeksforGeeks - not linked yet" />
-  <img src="profile/cards/13-link-7.svg" width="13.4%" alt="HackerRank - not linked yet" />
+  <a href="https://github.com/kshashank889-source"><img src="profile/cards/13-link-1.svg" width="23.5%" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/shashank-kumar-650a76278/"><img src="profile/cards/13-link-2.svg" width="23.5%" alt="LinkedIn" /></a>
+  <a href="mailto:kshashank889@gmail.com"><img src="profile/cards/13-link-3.svg" width="23.5%" alt="Email" /></a>
+  <img src="profile/cards/13-link-4.svg" width="23.5%" alt="LeetCode - not linked yet" />
 </p>
 
 <p align="center">
