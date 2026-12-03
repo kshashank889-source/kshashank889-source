@@ -57,7 +57,7 @@ jobs:
           git add README.md SETUP.md THIRD-PARTY-NOTICES.md preview.html .gitignore profile/
           if ! git diff --cached --quiet; then
             git commit -m "chore: initialize prepared profile sources and fonts"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git -c rebase.autoStash=true pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
       - name: Install renderer dependencies
@@ -73,6 +73,6 @@ jobs:
           git add profile/cards/
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh profile cards"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git -c rebase.autoStash=true pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
