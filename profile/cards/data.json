@@ -7,10 +7,6 @@
   "created_at": "2026-02-17T19:03:28Z",
   "days": [
     {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
       "date": "2025-12-05",
       "count": 0
     },
@@ -1464,14 +1460,18 @@
     },
     {
       "date": "2026-12-03",
-      "count": 10
+      "count": 13
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0
     }
   ],
   "repos": [
     {
       "name": "NewsScope-AI-repo",
       "url": "https://github.com/kshashank889-source/NewsScope-AI-repo",
-      "description": null,
+      "description": "AI-assisted news and media analysis with credibility classification, political-bias detection, multilingual summaries, and voice output. Built with Flask, PyTorch, and Hugging Face Transformers.",
       "language": "HTML",
       "stars": 0
     },
@@ -1485,19 +1485,19 @@
   ],
   "languages": {
     "Dockerfile": 428,
-    "Python": 97438,
+    "Python": 98002,
     "CSS": 7570,
-    "HTML": 55688
+    "HTML": 55108
   },
-  "commits": 13,
+  "commits": 16,
   "prs": 0,
   "issues": 0,
   "contributed_to": 0,
   "achievements": [],
   "achievements_status": "unavailable",
   "source": "GitHub GraphQL API",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "calendar_source": "GitHub GraphQL API",
   "sample": false,
-  "contributions": 16
+  "contributions": 19
 }
